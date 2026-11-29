@@ -1,0 +1,8 @@
+{
+  "name": "Clarity — Personal Spending & Shared Expense Tracker",
+  "description": "A clean, minimal pe",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
